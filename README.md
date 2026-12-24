@@ -1,14 +1,32 @@
-<p align="center">
-  <img src="assets/cover.png" alt="tsql-retail-ops-analytics · Verde Terminal cover" width="100%" />
-</p>
+<p align="center"><img src="assets/gavi/cover-en.png" alt="GaviSQL" width="100%"></p>
 
-**🇺🇸 English** | [🇧🇷 Português](README.pt-BR.md)
+<h1 align="center">GaviSQL</h1>
+<p align="center"><b>Made the query that froze the sales dashboard 68 times faster.</b></p>
 
-# 🗄️ tsql-retail-ops-analytics
+<div align="center">
 
-[![CI](https://github.com/gavicode/tsql-retail-ops-analytics/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicode/tsql-retail-ops-analytics/actions/workflows/ci.yml)
+[![CI](https://github.com/gavicode/GaviSQL/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicode/GaviSQL/actions/workflows/ci.yml)
 [![Dialect: T-SQL](https://img.shields.io/badge/Dialect-T--SQL%20(SQL%20Server)-CC2927.svg)](https://learn.microsoft.com/sql/t-sql/)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-green.svg)](LICENSE)
+
+</div>
+
+<p align="center"><b>English</b> · <a href="README.pt-BR.md">Português</a></p>
+
+## ▶ See it working
+
+<a href="https://gavicode.github.io/assets/video/sql.mp4"><img src="assets/gavi/demo.gif" alt="GaviSQL demo" width="100%"></a>
+
+<sub>Click to watch the full video · 100% fictional data</sub>
+
+## In 30 seconds
+
+| | |
+|---|---|
+| **The problem** | A retail-ops query took 6.8 seconds and froze the whole dashboard. |
+| **What it does** | Execution-plan analysis, T-SQL rewrite and the right indexes, all versioned and CI-tested. |
+| **The result** | The same query answers in 0.1 seconds, with measured before and after. |
+| **Who it's for** | Companies with slow reports or dashboards because of the database. |
 
 A **100% synthetic, production-inspired T-SQL / SQL Server analytics and DBA toolkit** demonstrating real-world multi-store retail operations, warehouse logistics (WMS), POS/fiscal reconciliation, lock contention observability, and least-privilege RBAC.
 

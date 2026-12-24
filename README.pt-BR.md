@@ -1,14 +1,32 @@
-<p align="center">
-  <img src="assets/cover.png" alt="tsql-retail-ops-analytics · Verde Terminal cover" width="100%" />
-</p>
+<p align="center"><img src="assets/gavi/cover-pt.png" alt="GaviSQL" width="100%"></p>
 
-[🇺🇸 English](README.md) | **🇧🇷 Português**
+<h1 align="center">GaviSQL</h1>
+<p align="center"><b>Deixou a consulta que travava o painel de vendas 68 vezes mais rápida.</b></p>
 
-# 🗄️ tsql-retail-ops-analytics: correções de SQL Server vindas da produção
+<div align="center">
 
-[![CI](https://github.com/gavicode/tsql-retail-ops-analytics/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicode/tsql-retail-ops-analytics/actions/workflows/ci.yml)
+[![CI](https://github.com/gavicode/GaviSQL/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicode/GaviSQL/actions/workflows/ci.yml)
 [![Dialeto: T-SQL](https://img.shields.io/badge/Dialeto-T--SQL%20(SQL%20Server)-CC2927.svg)](https://learn.microsoft.com/sql/t-sql/)
 [![Licença: Apache-2.0](https://img.shields.io/badge/licen%C3%A7a-Apache_2.0-green.svg)](LICENSE)
+
+</div>
+
+<p align="center"><a href="README.md">English</a> · <b>Português</b></p>
+
+## ▶ Veja funcionando
+
+<a href="https://gavicode.github.io/assets/video/sql.mp4"><img src="assets/gavi/demo.gif" alt="GaviSQL demo" width="100%"></a>
+
+<sub>Clique para ver o vídeo completo · dados 100% fictícios</sub>
+
+## Em 30 segundos
+
+| | |
+|---|---|
+| **A dor** | Uma consulta de operação de varejo levava 6,8 segundos e travava o painel inteiro. |
+| **O que faz** | Análise do plano de execução, reescrita do T-SQL e índices certos, tudo versionado e testado no CI. |
+| **O resultado** | A mesma consulta responde em 0,1 segundo, com antes e depois medidos. |
+| **Para quem é** | Empresas com relatório ou painel lento por causa do banco de dados. |
 
 Problemas reais de **SQL Server** que resolvi no trabalho, refeitos sobre um banco **inteiramente fictício** (uma rede de lojas inventada, com estoque, caixas retornáveis, notas fiscais e depósito). Cada caso mostra o antes, o depois e o porquê, e **tudo roda num SQL Server 2022 de verdade a cada mudança** (CI), com testes que falham se o resultado estiver errado.
 
