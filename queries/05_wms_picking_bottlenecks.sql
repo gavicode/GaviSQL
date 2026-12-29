@@ -13,7 +13,6 @@ SELECT
         CASE
             WHEN t.completed_at IS NOT NULL
             THEN CAST(DATEDIFF(MINUTE, t.created_at, t.completed_at) AS DECIMAL(10,2))
-            ELSE NULL
         END
     ) AS avg_completion_minutes
 FROM dbo.wms_picking_tasks AS t WITH (NOLOCK)

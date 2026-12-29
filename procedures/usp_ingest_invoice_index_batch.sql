@@ -36,7 +36,7 @@ BEGIN
               AND LEN(st.access_key) = 44
         )
         INSERT INTO dbo.invoice_platform_index (access_key, registry_id, issued_at, imported_at, total_amount)
-        OUTPUT inserted.access_key, inserted.registry_id INTO @inserted (access_key, registry_id)
+        OUTPUT inserted.access_key, inserted.registry_id INTO @inserted (access_key, registry_id) -- noqa: CP01
         SELECT b.access_key, b.registry_id, b.issued_at, b.imported_at, b.total_amount
         FROM batch AS b
         WHERE b.rn_key = 1

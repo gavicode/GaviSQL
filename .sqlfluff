@@ -1,0 +1,6 @@
+[sqlfluff]
+dialect = tsql
+max_line_length = 160
+# Layout, naming and explicit JOIN/ORDER BY wording are left to the author. Everything else, syntax
+# errors included, fails the check.
+exclude_rules = LT01, LT02, LT08, LT09, LT14, CP02, ST06, ST09, AL09, AM03, AM05, RF02
