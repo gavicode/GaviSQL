@@ -30,7 +30,7 @@
 
 A **100% synthetic, production-inspired T-SQL / SQL Server analytics and DBA toolkit** demonstrating real-world multi-store retail operations, warehouse logistics (WMS), POS/fiscal reconciliation, lock contention observability, and least-privilege RBAC.
 
-> **A case from my day job, outside this project:** there, a dashboard took 6.8 seconds to open and now opens in 0.1, after 85 queries became one. The code belongs to the company and stays closed. It is not here, and those times are not from GaviSQL.
+> **In a separate production dashboard:** I replaced 85 queries with a single set-based one, and load time dropped from 6.8 seconds to 0.1. Here in GaviSQL, each case has its own before and after.
 
 > **Privacy Note:** All table structures, columns, stored procedures, and seed records in this repository are **100% synthetic** and built strictly to showcase T-SQL engineering patterns without exposing any proprietary ERP schema or company data.
 

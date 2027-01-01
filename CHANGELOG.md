@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- README and covers: the 6.8 to 0.1 second dashboard is a case from my day job, not part of this project, and no longer shows as its result.
+- README and covers: the 6.8 to 0.1 second dashboard is now presented as separate work, not as a result of this project.
 - Irreversible customer anonymization (LGPD, art. 18) and batch invoice ingest procedures.
 - Every script runs against a real SQL Server 2022 on every change.
 - SQL and Python are checked by sqlfluff and ruff on every change.
