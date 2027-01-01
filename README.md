@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/gavi/cover-en.png" alt="GaviSQL" width="100%"></p>
 
 <h1 align="center">GaviSQL</h1>
-<p align="center"><b>Made the query that froze the sales dashboard 68 times faster.</b></p>
+<p align="center"><b>Slow SQL Server queries, rebuilt on made-up data and tested on every change.</b></p>
 
 <div align="center">
 
@@ -23,12 +23,14 @@
 
 | | |
 |---|---|
-| **The problem** | A retail-ops query took 6.8 seconds and froze the whole dashboard. |
-| **What it does** | Execution-plan analysis, T-SQL rewrite and the right indexes, all versioned and CI-tested. |
-| **The result** | The same query answers in 0.1 seconds, with measured before and after. |
+| **The problem** | Reports that time out, imports that duplicate rows, items counted twice. |
+| **What it does** | Shows the old query, the new one and the reason for the change, all versioned and CI-tested. |
+| **The result** | Patterns ready to adapt, with tests that check the results. |
 | **Who it's for** | Companies with slow reports or dashboards because of the database. |
 
 A **100% synthetic, production-inspired T-SQL / SQL Server analytics and DBA toolkit** demonstrating real-world multi-store retail operations, warehouse logistics (WMS), POS/fiscal reconciliation, lock contention observability, and least-privilege RBAC.
+
+> **A case from my day job, outside this project:** there, a dashboard took 6.8 seconds to open and now opens in 0.1, after 85 queries became one. The code belongs to the company and stays closed. It is not here, and those times are not from GaviSQL.
 
 > **Privacy Note:** All table structures, columns, stored procedures, and seed records in this repository are **100% synthetic** and built strictly to showcase T-SQL engineering patterns without exposing any proprietary ERP schema or company data.
 

@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/gavi/cover-pt.png" alt="GaviSQL" width="100%"></p>
 
 <h1 align="center">GaviSQL</h1>
-<p align="center"><b>Deixou a consulta que travava o painel de vendas 68 vezes mais rápida.</b></p>
+<p align="center"><b>Consultas lentas do SQL Server, refeitas com dados inventados e testadas a cada mudança.</b></p>
 
 <div align="center">
 
@@ -23,12 +23,14 @@
 
 | | |
 |---|---|
-| **A dor** | Uma consulta de operação de varejo levava 6,8 segundos e travava o painel inteiro. |
-| **O que faz** | Análise do plano de execução, reescrita do T-SQL e índices certos, tudo versionado e testado no CI. |
-| **O resultado** | A mesma consulta responde em 0,1 segundo, com antes e depois medidos. |
+| **A dor** | Relatório que estoura o tempo, importação que duplica registro, item contado em dobro. |
+| **O que faz** | Mostra a consulta antiga, a nova e o motivo da troca, tudo versionado e testado no CI. |
+| **O resultado** | Padrões prontos para adaptar, com testes que conferem o resultado. |
 | **Para quem é** | Empresas com relatório ou painel lento por causa do banco de dados. |
 
 Problemas reais de **SQL Server** que resolvi no trabalho, refeitos sobre um banco **inteiramente fictício** (uma rede de lojas inventada, com estoque, caixas retornáveis, notas fiscais e depósito). Cada caso mostra o antes, o depois e o porquê, e **tudo roda num SQL Server 2022 de verdade a cada mudança** (CI), com testes que falham se o resultado estiver errado.
+
+> **Um caso do meu emprego, fora deste projeto:** lá, um painel levava 6,8 segundos para abrir e passou a abrir em 0,1, quando 85 consultas viraram uma. O código é da empresa e continua fechado. Ele não está aqui, e esses tempos não são do GaviSQL.
 
 > **Sobre os dados:** tabelas, colunas, procedures e registros são todos inventados. Nada aqui vem de um sistema ou de uma empresa real.
 
