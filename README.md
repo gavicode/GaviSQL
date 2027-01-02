@@ -38,7 +38,7 @@ A **100% synthetic, production-inspired T-SQL / SQL Server analytics and DBA too
 
 ## In plain words
 
-Slow reports when an optional filter comes in blank, batch imports that duplicate rows or stop at the first error, dashboards that sum 12 months of logs on every load, items counted twice, a bot with too much access, an LGPD erasure request that would break orders: these are real SQL Server problems I solved at work.
+Slow reports when an optional filter comes in blank, batch imports that duplicate rows or stop at the first error, dashboards that sum 12 months of logs on every load, items counted twice, a bot with too much access, an LGPD erasure request that would break orders: these are real SQL Server problems I solved in production.
 
 Each one is rebuilt here on a fully fictional database, with the before, the after and the why.
 

@@ -28,7 +28,7 @@
 | **O resultado** | Padrões prontos para adaptar, com testes que conferem o resultado. |
 | **Para quem é** | Empresas com relatório ou painel lento por causa do banco de dados. |
 
-Problemas reais de **SQL Server** que resolvi no trabalho, refeitos sobre um banco **inteiramente fictício** (uma rede de lojas inventada, com estoque, caixas retornáveis, notas fiscais e depósito). Cada caso mostra o antes, o depois e o porquê, e **tudo roda num SQL Server 2022 de verdade a cada mudança** (CI), com testes que falham se o resultado estiver errado.
+Problemas reais de **SQL Server** que resolvi em produção, refeitos sobre um banco **inteiramente fictício** (uma rede de lojas inventada, com estoque, caixas retornáveis, notas fiscais e depósito). Cada caso mostra o antes, o depois e o porquê, e **tudo roda num SQL Server 2022 de verdade a cada mudança** (CI), com testes que falham se o resultado estiver errado.
 
 > **Em outro painel, em produção:** troquei 85 consultas por uma só, que já volta somada, e a abertura caiu de 6,8 para 0,1 segundo. Aqui no GaviSQL, cada caso tem o seu próprio antes e depois.
 
